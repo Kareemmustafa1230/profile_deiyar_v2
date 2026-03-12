@@ -25,5 +25,7 @@ deyar.zip
 *.sln
 *.sw?
 *.env 
+.env
+build
 
 *.zip
